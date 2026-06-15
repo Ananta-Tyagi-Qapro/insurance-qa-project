@@ -1,27 +1,88 @@
-insurance-manual-qa
-Manual QA components for an Insurance Management System
+# Insurance Management System - Manual QA Project
 
-Insurance Manual QA Project
-This repository contains manual QA documentation for a sample Insurance Management System project. The goal is to showcase practical test planning and execution skills based on real-world project structure.
+## Project Overview
 
-Project Overview
-The Insurance Management System is divided into 3 key modules:
+This repository contains Manual QA artifacts for a sample Insurance Management System. The project was designed to simulate a real-world enterprise application and demonstrate skills in test planning, test design, requirement traceability, defect reporting, and business flow analysis.
 
-User Portal – Customer-facing platform to manage policies and claims.
-Admin Panel – Internal panel for administrators to manage users, policy records, claims, etc.
-Third-party Services – External API integrations (e.g., Aadhaar verification, payment gateways).
-📄 Repository Contents
-File Name	Description
-insurance_testcases_user_portal.txt	Functional test cases for User Portal
-insurance_testcases_admin_panel.txt	Functional test cases for Admin Panel
-insurance_testcases_third_party.txt	Functional test cases for 3rd-party services
-insurance_rtm.txt	Requirement Traceability Matrix
-insurance_bug_reports.txt	Sample bug reports with expected vs actual
-🛠️ Tools Used
-Test case design: Excel / Notepad
-Bug reporting: JIRA (real project)
-Version Control: Git & GitHub
-✅ Status
-This marks the Manual QA Insurance Project completion.
+## Application Modules
+
+### User Portal
+
+Customer-facing module used to:
+
+* Register and manage accounts
+* Purchase insurance policies
+* View policy details
+* Submit and track claims
+
+### Admin Panel
+
+Administrative module used to:
+
+* Manage users
+* Manage insurance products
+* Review and process claims
+* Generate operational reports
+
+### Third-Party Services
+
+External integrations including:
+
+* Identity verification services
+* Payment gateway integrations
+* Notification services (Email/SMS)
+
+## Repository Structure
+
+### User Portal
+
+Contains test scenarios and test cases for customer-facing functionality.
+
+### Admin Panel
+
+Contains test scenarios and test cases for administrator workflows.
+
+### Third-Party Services
+
+Contains integration test scenarios covering external service interactions.
+
+### RTM
+
+Requirement Traceability Matrix linking requirements to test coverage.
+
+### Bug Reports
+
+Sample defects documented with severity, priority, expected results, actual results, and reproduction steps.
+
+### Business Flows
+
+Business process flows used to understand and validate end-to-end application behavior.
+
+### Screenshots
+
+Supporting evidence and reference screenshots used during testing activities.
+
+## Testing Activities Covered
+
+* Functional Testing
+* Positive and Negative Testing
+* Boundary Value Testing
+* Requirement Traceability
+* Defect Reporting
+* Business Flow Validation
+* Test Scenario Design
+* Test Case Design
+
+## Tools Used
+
+* Microsoft Excel
+* GitHub
+* JIRA (project-style defect tracking)
+* Documentation and Reporting Tools
+
+## Objective
+
+The purpose of this project is to demonstrate practical Manual QA skills using a realistic Insurance domain application structure and industry-standard testing artifacts.
+
 
 📬 Contact
