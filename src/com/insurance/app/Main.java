@@ -45,7 +45,7 @@ public class Main {
 	        	);
 	        System.out.println(p.getPolicyName());
 	        System.out.println(p.getPolicyType());
-	        System.out.println(p.getPolicyStatus());
+	        System.out.println(p.getPolicyStatus());qqq
 	        System.out.println(p.getCoverageAmt());
 	        System.out.println(p.getEndDate());
 	        System.out.println(p.getPolicyId());
